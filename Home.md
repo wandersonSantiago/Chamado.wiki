@@ -1,6 +1,6 @@
 # Sistema de help desk
 
-O sistema permite a abertura de chamados, que serão analisadas pela equipe de suporte T.I
+Sistema que permite a abertura de chamados, que serão analisadas pela equipe de suporte T.I
 
 
 * **Título**: Faça uma breve apresentação do caso.
